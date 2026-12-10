@@ -1,5 +1,5 @@
 {% set name = "robotraconteur_companion_python" %}
-{% set version = "0.4.1" %}
+{% set version = "0.4.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/robotraconteur/robotraconteur_companion_python/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 21f37f1024faa15993e9ee5249b50e3885581ffd02ff6ecad82ee48a7092af85
+  sha256: 98f429096f9988f7d10bb73d43ffd25893a06c8be04f900628e899acdfc190cb
 
 build:
   noarch: python
